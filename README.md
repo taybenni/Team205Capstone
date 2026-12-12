@@ -10,8 +10,8 @@ Project Background: Our University of Delaware Capstone Design team has develope
 
 
 Repository Contents:
-- Download and Access the (MATLAB code)[PKTankApp_final.m] to run the app and look at the code used to create it
-- Access the (User Manual)[User%20Manual.pdf] to see instructions on how to setup and perform the experiment
-- Access the (AI Guide)[AI%20Guide.pdf] for instructions on how to effectively write AI prompts for analysis
-- Access the (Final Review.pdf)[Final%20Review.pdf] for a slide deck with more context about the project and information on the design process
- - Access (DesignWalkThrough)[DesignWalkThrough.mov] and (MatlabUIDemo)[MatlabUIDemo.mp4] for the videos that were embedded in the presentation showing the use of the hardware and software
+- Download and Access the [MATLAB code](PKTankApp_final.m) to run the app and look at the code used to create it
+- Access the [User Manual](User%20Manual.pdf) to see instructions on how to setup and perform the experiment
+- Access the [AI Guide](AI%20Guide.pdf) for instructions on how to effectively write AI prompts for analysis
+- Access the [Final Review.pdf](Final%20Review.pdf) for a slide deck with more context about the project and information on the design process
+ - Access [DesignWalkThrough](DesignWalkThrough.mov) and [MatlabUIDemo](MatlabUIDemo.mp4) for the videos that were embedded in the presentation showing the use of the hardware and software
